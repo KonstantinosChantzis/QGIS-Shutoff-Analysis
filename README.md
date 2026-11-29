@@ -3,7 +3,7 @@
 [English](#english) | [Deutsch](#deutsch)
 
 <a id="english"></a>
-A QGIS plugin that shows which **pipe/cable sections and house connections or buildings are cut off** when one or more valves or switches are closed. It traces the network from the supply points (e.g. waterworks, substation) with a breadth-first search written in pure Python – no networkx or other extra libraries are needed, so it runs in every QGIS installation. Valves that are normally closed (e.g. ring separation points) are read from a status field and taken into account.
+**Absperr-Analyse** is a QGIS plugin (Python / PyQGIS), published in the [official QGIS Plugin Repository](https://plugins.qgis.org/plugins/absperr_analyse/), that shows which **pipe/cable sections and house connections or buildings are cut off** when one or more valves or switches are closed. It traces the network from the supply points (e.g. waterworks, substation) with a breadth-first search written in pure Python – no networkx or other extra libraries are needed, so it runs in every QGIS installation. Valves that are normally closed (e.g. ring separation points) are read from a status field and taken into account.
 
 ![Test result preview](images/00_testergebnis_vorschau.png)
 
@@ -39,6 +39,9 @@ In all scenarios the note *"Valve S5 is not on any line"* appears. The core logi
 
 ## Installation
 
+**From the QGIS Plugin Repository (recommended):** QGIS → **Plugins → Manage and Install Plugins → All** → search for **Absperr-Analyse** → **Install Plugin**
+
+**From ZIP:**
 1. Download `absperr_analyse.zip` (or zip the folder `absperr_analyse/`).
 2. QGIS → *Plugins → Manage and Install Plugins → Install from ZIP*.
 3. Start via *Vector → Shut-off Analysis* or the toolbar button.
@@ -77,7 +80,7 @@ MIT – see [LICENSE](LICENSE).
 <a id="deutsch"></a>
 # Deutsch
 
-Ein QGIS-Plugin, das zeigt, welche **Leitungsabschnitte und Hausanschlüsse bzw. Gebäude abgetrennt werden**, wenn ein oder mehrere Schieber oder Schalter geschlossen werden. Das Netz wird von den Einspeisungen (z. B. Wasserwerk, Umspannwerk) aus mit einer Breitensuche in reinem Python verfolgt – ohne networkx oder andere zusätzliche Bibliotheken, daher läuft es in jeder QGIS-Installation. Schieber, die im Normalbetrieb geschlossen sind (z. B. Ring-Trennstellen), werden aus einem Statusfeld gelesen und berücksichtigt.
+**Absperr-Analyse** ist ein QGIS-Plugin (Python / PyQGIS), veröffentlicht im [offiziellen QGIS-Plugin-Repository](https://plugins.qgis.org/plugins/absperr_analyse/), das zeigt, welche **Leitungsabschnitte und Hausanschlüsse bzw. Gebäude abgetrennt werden**, wenn ein oder mehrere Schieber oder Schalter geschlossen werden. Das Netz wird von den Einspeisungen (z. B. Wasserwerk, Umspannwerk) aus mit einer Breitensuche in reinem Python verfolgt – ohne networkx oder andere zusätzliche Bibliotheken, daher läuft es in jeder QGIS-Installation. Schieber, die im Normalbetrieb geschlossen sind (z. B. Ring-Trennstellen), werden aus einem Statusfeld gelesen und berücksichtigt.
 
 ![Vorschau Testergebnis](images/00_testergebnis_vorschau.png)
 
@@ -113,6 +116,9 @@ In allen Szenarien erscheint der Hinweis *„Schieber S5 liegt auf keiner Leitun
 
 ## Installation
 
+**Aus dem QGIS-Plugin-Repository (empfohlen):** QGIS → **Erweiterungen → Erweiterungen verwalten und installieren → Alle** → nach **Absperr-Analyse** suchen → **Erweiterung installieren**
+
+**Aus ZIP:**
 1. `absperr_analyse.zip` herunterladen (oder den Ordner `absperr_analyse/` zippen).
 2. QGIS → *Erweiterungen → Erweiterungen verwalten und installieren → Aus ZIP installieren*.
 3. Start über *Vektor → Absperr-Analyse* oder den Knopf in der Werkzeugleiste.
